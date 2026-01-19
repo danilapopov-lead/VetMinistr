@@ -1,0 +1,33 @@
+[project]
+name = "ministr"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "icecream>=2.1.7",
+    "langchain>=0.3.27",
+    "langchain-community>=0.3.30",
+    "langchain-openai>=0.3.32",
+    "langgraph>=0.6.7",
+    "langgraph-checkpoint-postgres>=2.0.24",
+    "langmem>=0.0.29",
+    "openai>=1.107.0",
+    "psycopg[binary]>=3.2.10",
+    "pydantic[email]>=2.11.7",
+    "sentry-sdk==2.11.0",
+    "telethon>=1.41.2",
+    "apscheduler>=3.10.0", # (или просто "apscheduler")
+    "fastapi>=0.111.1",
+    "uvicorn[standard]>=0.30.3", # Cервер для запуска FastAPI
+    "asyncpg>=0.29.0",
+"python-multipart>=0.0.9",
+
+    # 2. Для работы с БД (наши модели)
+    "sqlmodel>=0.0.21", # Он сам установит SQLAlchemy
+    "bcrypt==4.0.1",
+    "passlib[bcrypt]==1.7.4",
+    # 3. Для Аутентификации (вход в UI)
+    "python-jose[cryptography]>=3.3.0", # Для создания JWT-токенов
+]
