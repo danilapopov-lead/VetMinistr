@@ -2,8 +2,10 @@ version: "3.9"
 services:
   app:
     build: .
-    container_name: myapp
+    container_name: vet_ministr_app
     restart: unless-stopped
 
     volumes:
       - .:/app   
+    ports:
+      - "8070:8000"

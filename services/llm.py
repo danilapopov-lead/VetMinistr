@@ -52,7 +52,7 @@ class BankAssistant:
 
         self.checkpointer = InMemorySaver()
 
-        tools = [ self.send_geo_location, self.send_reactions, self.get_oked, self.get_terr]
+        tools = [ self.send_geo_location, self.get_oked, self.get_terr]
 
         self.agent = create_react_agent(
             model=self.llm,
